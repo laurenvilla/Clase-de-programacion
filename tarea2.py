@@ -5,15 +5,15 @@ for i in range(1, 51):
 print(lista)
 bases= []
 for base in ("adenina", "citosina", "guanina", "timina"):
-    bases.append(base) #agrega las bases a la lista vacia base
+    bases.append(base)  # Agrega cada base a la lista.
 print(bases)
-print(len(bases)) #imprime rl numero de elementos en la lista bases
-print(bases[0:4]) #indica cuales numeros de elementos se van a imprirmir de la lista
+print(len(bases))  # Imprime el número de elementos de la lista.
+print(bases[0:4])  # Imprime los elementos desde el índice 0 hasta el 3.
 
 
 #2. Crear una lista vacía y llenarla con los números múltiplos de 5 del 2 al 50 (5,10,15,...,40,45,50). Nota: hay que usar un  ciclo, no se vale generarla directamente con [5,10,15,...,40,45,50] ni list(range(0,50,5)) (3 puntos)
 lista2=list()
-for i in range(1,10):
+for i in range(1, 11):
     lista2.append(i*5)
 print(lista2)
 
@@ -26,52 +26,53 @@ for x in range (1,11):
 contador = 1
 while contador <= 10:
     print(contador)
-contador = contador + 1 
-#aqui al uno se le va sumando uno hasta llegar al 10 porque se vuelve falso si es mayor a 10
+    contador = contador + 1
+# La condición contador <= 10 comprueba si contador es menor o igual que 10.
+# Se suma 1 dentro del ciclo; al llegar a 11, la condición es falsa y termina.
 contadores = 11
-while contadors <=10:
-    print(contadors)
-    contadors=contadors-1
-#esto no va imprimir nada porque la condicion es falsa desde el inicio ya que 11 no es mayor o igual a 10
-#el valor incial es donde inicia el conteo y es valor de la condicion es el limite del conteo y la contabilidad es el valor que se le va sumando o restando al valor inicial para que llegue al limite de la condicion
+while contadores <= 10:
+    print(contadores)
+    contadores = contadores - 1
+# No imprime nada porque 11 es mayor que 10, así que 11 <= 10 es falso.
 temperatura= 25
 while temperatura <=37:
-    print(f"temepratura actual: {temperatura}°C")
-    temperatura=temperatura+2
+    print(f"Temperatura actual: {temperatura}°C")
+    temperatura = temperatura + 2
 contador= 34
 if contador <0:
     print("true")
-else: contador = contador + 10
+else:
+    contador = contador + 10
 intercel=20
 while intercel>8:
     print("RNA")
-    intercel2=intercel-1
-#aqui se va a imprimir RNA 12 veces porque ews el numero de veces que se resto hasta llegar a 8, ya que la condicion es que sea mayor a 8 y se le va restando 1 al valor inicial de 20 hasta llegar a 8
+    intercel = intercel - 1
+# Se imprime RNA 12 veces: intercel baja de 20 a 8 y el ciclo termina
+# cuando intercel > 8 deja de cumplirse.
 intercel2=40
 while intercel2>=20:
     print("DNA")
     intercel2=intercel2-2
-    #aqui se va a imprimir DNA 11 veces porque es el numero de veces que se resta el -2 del 40 hasta llegar a 20, ya que la condicion es que sea mayor o igual a 20 y se le va restando 2 al valor inicial de 40 hasta llegar a 20
+    # Se imprime DNA 11 veces; al llegar a 18, intercel2 >= 20 es falso.
 for digito in "1413":
     print(digito)
-numero= 13459
+numero = 13459
 for digito in str(numero):
-    print(numero)
-listDNA_sequence= []
-for base in["A","A","T","T","G","C"]:
+    print(digito)  # Imprime el dígito actual, no el número completo.
+listDNA_sequence = []
+for base in ["A", "A", "T", "T", "G", "C"]:
     listDNA_sequence.append(base)
-print(f"hay{listDNA_sequence.count("T")} timinas,{listDNA_sequence.count("A")}adeninas,{listDNA_sequence.count("G")}guaninas y {listDNA_sequence.count("C")}citosinas")
-#dada una secuencia de proteina imprirmir cuantas veces se reepite un aminoacido
-listPP_sequence= []
-for aminoacid in ["Cys","Try","Lle","Gln","Asp","Asp","Cys","Pro","Leu","Gly"]:
+print(f"Hay {listDNA_sequence.count('T')} timinas, {listDNA_sequence.count('A')} adeninas, {listDNA_sequence.count('G')} guaninas y {listDNA_sequence.count('C')} citosinas.")
+# Dada una secuencia de proteína, contar cuántas veces aparece cada aminoácido.
+listPP_sequence = []
+for aminoacid in ["Cys", "Try", "Lle", "Gln", "Asp", "Asp", "Cys", "Pro", "Leu", "Gly"]:
     listPP_sequence.append(aminoacid)
-print(f"hay {listPP_sequence.count("Cys")} cisteinas,{listPP_sequence.count("Try")} tirosinas,{listPP_sequence.count("Lle")} isoleucinas,{listPP_sequence.count("Gln")} glutaminas,{listPP_sequence.count("Asp")} aspartatos,{listPP_sequence.count("Pro")} prolina y {listPP_sequence.count("Gly")} glicinas")
-adeninas= "AAAAAAAAA"
-citositas= "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
-timinas= "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
-guaninas= "GGGGGGGGGGGGGGGGGGGG"
-listaDeNeuclotidos= ["adeninas","citositas","timinas","guaninas"]
-for element in listaDeNeuclotidos:
-    if element is "A":
-        "A"=="A"+ "A"
-        print(adeninas)
+print(f"Hay {listPP_sequence.count('Cys')} cisteínas, {listPP_sequence.count('Try')} tirosinas, {listPP_sequence.count('Lle')} isoleucinas, {listPP_sequence.count('Gln')} glutaminas, {listPP_sequence.count('Asp')} aspartatos, {listPP_sequence.count('Pro')} prolina y {listPP_sequence.count('Gly')} glicinas.")
+
+# Contar adeninas recorriendo las bases. Cada elemento contiene una base
+# (por ejemplo, "A"), no el nombre de una base.
+adeninas = 0
+for base in listDNA_sequence:
+    if base == "A":
+        adeninas = adeninas + 1
+print(f"Número de adeninas: {adeninas}")
